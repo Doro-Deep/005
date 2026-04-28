@@ -1,0 +1,19 @@
+# 智能垃圾分类识别系统 - 依赖库列表
+
+# 基础依赖（必须安装）
+opencv-python>=4.5.0
+pillow>=8.0.0
+numpy>=1.19.0
+
+# 深度学习框架（可选，用于加载预训练模型）
+# 根据使用的模型格式选择安装
+
+# TensorFlow/Keras模型支持 (.h5)
+# tensorflow>=2.0.0
+
+# PyTorch模型支持 (.pt, .pth)
+# torch>=1.7.0
+# torchvision>=0.8.0
+
+# ONNX模型支持 (.onnx)
+# onnxruntime>=1.10.0
